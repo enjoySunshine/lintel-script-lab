@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# lintel-script-lab 命令行包装：./bin/lintel [report|verify|json|svg ...]
+set -euo pipefail
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec node "$SCRIPT_DIR/../lintel/cli.mjs" "$@"
